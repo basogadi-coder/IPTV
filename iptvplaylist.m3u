@@ -113,3 +113,10 @@ https://a-cdn.klowdtv.com/live1/aweint/playlist.m3u8
 https://bdd9b4ef.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/c005ecb3-f936-423e-be9e-725108e3089e/1.m3u8
 #EXTINF:-1,ION TV
 https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1,CNN International
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1,DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1,NHK World
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+
