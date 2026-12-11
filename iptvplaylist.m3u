@@ -83,3 +83,33 @@ http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9fmQ36Fz/IMG-20261209-232603.jpg",Qello Concerts
 https://ddcac597.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X1N0aW5ncmF5UWVsbG9Db25jZXJ0cy0xX0hMUw/master.m3u8?ads.wurl_channel=2194&ads.wurl_name=StingrayQelloConcerts&ads.coppa=0&ads.device_id=38d1643ef8f23eaa9928937796a9aa81&ads.dnt=0&ads.us_privacy=1---&ads.gdpr=1&ads.consent=&ads.app_name=wedotv&ads.app_bundle=desktop.wedotv.com&ads.app_store_url=https%3A%2F%2Fwedotv.com&ads.ifa_type=sessionid&ads.custom=wedotv&ads.device_make=desktop&ads.device_model=web&gdpr=1&gdpr_consent=&consent=&app_name=wedotv&app_store_url=https%3A%2F%2Fwedotv.com&content_url=https%3A%2F%2Fwedotv.com&site_page=https%3A%2F%2Fwedotv.com&did=38d1643ef8f23eaa9928937796a9aa81&app_bundle=desktop.wedotv.com&content_livestream=1&coppa=0&channel_name=Stingray%20Qello%20Concerts&content_custom_1_param=Stingray%20Qello%20Concerts&content_title=Stingray%20Qello%20Concerts&content_channel=Stingray%20Qello%20Concerts&content_network=wedotv&ifa_type=sessionid&did_type=sessionid&device_type=2&dnt=0&us_privacy=1---&lmt=0&ip=120.28.185.198&ua=Mozilla%2F5.0%20%28Linux%3B%20Android%2016%3B%2024090RA29G%20Build%2FBP2A.250605.031.A3%3B%20wv%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Version%2F4.0%20Chrome%2F158.0.8127.92%20Mobile%20Safari%2F537.36&content_genre=Music&content_cat=Music
+#EXTINF:-1,Reuters TV
+https://amg00453-reuters-amg00453c1-plex-us-2106.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-plexus/playlist.m3u8
+#EXTINF:-1,Qello Concerts
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=568
+#EXTINF:-1,Law and Crime TV
+https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
+#EXTINF:-1,People Are Awesome
+https://jukin-peopleareawesome-2-ca.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1,48 Hours
+https://dai.google.com/linear/hls/pb/event/JUr94WL2QAiVpGNHY5n5dA/stream/67b1e5ad-f50d-42d5-bf46-6393d598ffb1:TPE/variant/e4d6f26662448010dc810f7a40b209fd/bandwidth/426734.m3u8
+#EXTINF:-1,Create
+https://create.lls.pbs.org/index.m3u8
+#EXTINF:-1,Recipe.TV
+https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
+#EXTINF:-1,Bon Appétit
+https://bonappetit-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1,Entertainment Tonight
+https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
+#EXTINF:-1,AWE Live
+https://a-cdn.klowdtv.com/live1/awe_720p/playlist.m3u8
+#EXTINF:-1,AWE International
+https://a-cdn.klowdtv.com/live1/aweint/playlist.m3u8
+#EXTINF:-1,AWE Plus
+https://a-cdn.klowdtv.com/live1/aweint/playlist.m3u8
+#EXTINF:-1,Documentary+
+6c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/e9ddea40-7b46-4b7b-8690-c0d4df372907/4.m3u8
+#EXTINF:-1,ION Mystery
+https://bdd9b4ef.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/c005ecb3-f936-423e-be9e-725108e3089e/1.m3u8
+#EXTINF:-1,ION TV
+https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
